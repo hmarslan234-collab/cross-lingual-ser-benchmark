@@ -7,16 +7,18 @@ The study evaluates eGeMAPS descriptors and frozen WavLM-base+, XLS-R 300M, Whis
 
 ## Repository layout
 
-| Folder | Content |
+All files are kept at the top level of the repository.
+
+| Files | Content |
 |---|---|
-| `notebooks/` | Colab notebooks for feature extraction, probes, fine-tuning, fusion, statistics and SHAP analysis |
-| `metadata/` | File identifiers, speakers, labels, languages and fold assignments (no audio) |
-| `results/` | Result tables (`lolo_ser_results.csv`, `fusion_results.csv`, `final_statistics.csv`, summary tables), learned layer weights and prediction files |
-| `figures/` | Figures used in the paper |
+| `SER_cross_lingual.ipynb`, `Journal.ipynb`, `Journal_Azeem_Continue.ipynb` | Colab notebooks for feature extraction, probes, fine-tuning, fusion, statistics and SHAP analysis |
+| `*.csv` | Result tables (`lolo_ser_results.csv`, `fusion_results.csv`, `final_statistics.csv`, summary tables), learned layer weights, prediction files and the corpus manifest with file identifiers, speakers, labels, languages and folds |
+| `fig*.png` | Figures used in the paper |
+| `README.md`, `LICENSE`, `CITATION.cff` | Documentation, licence and citation file |
 
 ## Data
 
-The audio corpora are third-party resources and are **not** redistributed here. Obtain them from their original providers: CREMA-D, RAVDESS, SAVEE, TESS, EmoDB, EMOVO, ShEMO and the Urdu emotional speech corpus. The files in `metadata/` list the identifiers and splits needed to rebuild every experiment.
+The audio corpora are third-party resources and are **not** redistributed here. Obtain them from their original providers: CREMA-D, RAVDESS, SAVEE, TESS, EmoDB, EMOVO, ShEMO and the Urdu emotional speech corpus. The corpus manifest in the CSV files lists the identifiers, speakers, labels and splits needed to rebuild every experiment.
 
 Cached layer-wise embeddings (mean-pooled) are archived separately: see the Zenodo record linked below.
 
@@ -34,7 +36,7 @@ Google Colab, single NVIDIA Tesla T4 GPU; PyTorch, Hugging Face Transformers, Fu
 
 ## Statistics
 
-Differences are tested on the eight per-corpus UAR values (exact two-sided Wilcoxon signed-rank test, bootstrap confidence intervals over corpora, Holm correction within the confirmatory family). See `results/final_statistics.csv`.
+Differences are tested on the eight per-corpus UAR values (exact two-sided Wilcoxon signed-rank test, bootstrap confidence intervals over corpora, Holm correction within the confirmatory family). See `final_statistics.csv`.
 
 ## Citation
 
