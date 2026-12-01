@@ -1,0 +1,13 @@
+cff-version: 1.2.0
+message: "If you use this code or data, please cite it as below."
+title: "Cross-Lingual Speech Emotion Recognition Benchmark: code, metadata and results"
+type: software
+authors:
+  - family-names: "[Family name]"
+    given-names: "[Given name]"
+    orcid: "https://orcid.org/0000-0000-0000-0000"
+version: "1.0.0"
+date-released: "2026-12-01"
+license: MIT
+repository-code: "[GitHub repository URL]"
+doi: "[Zenodo DOI]"
